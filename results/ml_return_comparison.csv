@@ -1,0 +1,4 @@
+Model,Total_Return
+Baseline,0.004669337719134902
+XGBoost Filtered,-0.005494886928988501
+LSTM Filtered,0.0
